@@ -1,124 +1,133 @@
+<!-- HEADER BANNER -->
 <div align="center">
 
-# 👋 Hi there, I'm **Melvin Jessan**
-### **AI & ML Engineer | Full-Stack Developer | Data Analytics Enthusiast**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2E90FA,100:6C5CE7&height=220&section=header&text=Melvin%20Jessan&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20ML%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=60&descSize=20" alt="Banner" width="100%" />
 
-Building intelligent, scalable applications with AI, ML, MERN & modern web technologies.
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2E90FA&center=true&vertical=true&width=600&height=70&lines=Building+RAG+%26+Agentic+AI+Systems;Turning+Data+into+Intelligent+Products;Full-Stack+Apps+with+React+%26+Python" alt="Typing SVG" />
+</a>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2E90FA&center=true&vcenter=true&width=500&lines=AI+%26+ML+Engineer;Full-Stack+Developer;RAG+%26+Agentic+AI+Builder;Data+Analytics+Enthusiast)](https://git.io/typing-svg)
+<br/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=melvin93-glich&color=blueviolet&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
-  <a href="https://github.com/melvin93-glich?tab=followers"><img src="https://img.shields.io/github/followers/melvin93-glich?style=flat-square&color=blue&label=FOLLOWERS" alt="Followers" /></a>
-  <a href="https://github.com/melvin93-glich?tab=repositories"><img src="https://img.shields.io/github/stars/melvin93-glich?style=flat-square&color=yellow&label=TOTAL+STARS" alt="Stars" /></a>
-</p>
+<a href="https://mj-portfolio-three-pi.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Now-2E90FA?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/melvin-jessan-815b2b34b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://drive.google.com/drive/folders/1_t9Z4sZg9j9sCfI_do2TLhJno0SRuKM5?usp=drive_link"><img src="https://img.shields.io/badge/📄_Resume-Download-4285F4?style=for-the-badge" alt="Resume" /></a>
+<a href="mailto:kit28.24bam041@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-[🌐 Portfolio]([#-connect-with-me](https://mj-portfolio-three-pi.vercel.app/)) • [📄 Resume](https://drive.google.com/drive/folders/1_t9Z4sZg9j9sCfI_do2TLhJno0SRuKM5?usp=drive_link) • [💼 LinkedIn](https://www.linkedin.com/in/melvin-jessan-815b2b34b/) • [📧 Email](mailto:kit28.24bam041@gmail.com)
+<br/><br/>
 
----
+<img src="https://komarev.com/ghpvc/?username=melvin93-glich&color=blueviolet&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
+<a href="https://github.com/melvin93-glich?tab=followers"><img src="https://img.shields.io/github/followers/melvin93-glich?style=flat-square&color=blue&label=FOLLOWERS" alt="Followers" /></a>
 
 </div>
 
+---
+
 ## 👨‍💻 About Me
 
-Passionate **Software Engineer** specializing in **Artificial Intelligence, Machine Learning, and Full-Stack Development**. I love crafting intelligent agentic systems, RAG (Retrieval-Augmented Generation) architectures, and data-driven web applications that deliver real-world impact. Continuously exploring cutting-edge AI research, modern web frameworks, and clean code practices.
+I'm an **AI & ML engineer and full-stack developer** who loves turning ideas into intelligent, usable products. I build **RAG pipelines, agentic AI workflows, and data-driven web apps** that solve real problems.
 
-- 🔭 **Currently Working On**: Building advanced **RAG Pipelines** and **Agentic AI Workflow Systems**.
-- 🌱 **Currently Learning**: Fine-tuning Large Language Models (LLMs), Agentic Architectures & High-Performance Full-Stack Systems.
-- 🤝 **Open to Collaboration**: AI/ML research projects, open-source initiatives, and innovative web apps.
-- 💬 **Ask Me About**: Python, AI Agents, Machine Learning, React, C++, and Data Analytics.
+```python
+class MelvinJessan:
+    role      = "AI & ML Engineer | Full-Stack Developer"
+    location  = "Tamil Nadu, India 🇮🇳"
+    focus     = ["RAG Pipelines", "Agentic AI", "LLM Fine-tuning", "Data Analytics"]
+    stack     = ["Python", "React", "C++", "Pandas", "NumPy"]
+    currently = "Building advanced RAG & agent-based systems"
+    open_to   = ["AI/ML research", "Open-source", "Innovative web apps"]
+
+    def say_hi(self):
+        return "Let's build something intelligent together! 🚀"
+```
+
+| | |
+| :-- | :-- |
+| 🔭 **Working on** | Advanced **RAG pipelines** & **Agentic AI workflow systems** |
+| 🌱 **Learning** | LLM fine-tuning, agentic architectures, high-performance full-stack systems |
+| 🤝 **Collaborate on** | AI/ML research, open-source, and innovative web apps |
+| 💬 **Ask me about** | Python, AI Agents, Machine Learning, React, C++, Data Analytics |
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 🛠️ Tech Stack
 
-<details open>
-<summary><b>Languages & Core</b></summary>
-<br/>
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+**Languages**
 
-</details>
+<img src="https://skillicons.dev/icons?i=python,cpp,c,js,html,css&theme=dark" alt="Languages" />
 
-<details open>
-<summary><b>Artificial Intelligence & Machine Learning</b></summary>
-<br/>
+**Frontend**
 
-![LLMs](https://img.shields.io/badge/LLMs-Large_Language_Models-10A37F?style=for-the-badge&logo=openai&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-Retrieval_Augmented_Gen-FF6F61?style=for-the-badge&logo=ai&logoColor=white)
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-Autonomous_Agents-6C5CE7?style=for-the-badge)
+<img src="https://skillicons.dev/icons?i=react,html,css,js&theme=dark" alt="Frontend" />
+
+**Tools & Workflow**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Tools" />
+
+**AI / ML & Data**
+
+![LLMs](https://img.shields.io/badge/LLMs-10A37F?style=for-the-badge&logo=openai&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-FF6F61?style=for-the-badge)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-6C5CE7?style=for-the-badge)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-</details>
-
-<details open>
-<summary><b>Frontend Development</b></summary>
-<br/>
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>Tools & Developer Workflow</b></summary>
-<br/>
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-</details>
+</div>
 
 ---
 
-## 📌 Featured Projects
+## 🚀 Featured Projects
 
-| Project | Description | Tech Stack | Status | Repository |
-| :--- | :--- | :--- | :---: | :---: |
-| **AIRA** | Smart AI Assistant designed for railway information, schedules, and queries. | `Python` `AI` `LLM` | Completed | [📂 Code](https://github.com/melvin93-glich/AIRA-Your-AI-RAILWAY-ASSISTANT) |
-| **AI Skill Gap & Job System** | Recommends jobs and analyzes skill gaps using AI algorithms. | `Python` `ML` `Pandas` | Completed | [📂 Code](https://github.com/melvin93-glich/AI-Skill-Gap-Analysis-Job-Recommendation-System) |
-| **SmartStudy Assist** | Intelligent learning companion for students offering smart study utilities. | `Python` `React` `JS` | Completed | [📂 Code](https://github.com/melvin93-glich/SmartStudy-Assist) |
-| **Event Planner** | Modern web application to streamline event organization and management. | `React` `HTML5` `CSS3` | Completed | [📂 Code](https://github.com/melvin93-glich/Event-planner) |
-| **Smart-X Calculator** | Feature-rich smart calculator application supporting advanced computations. | `JavaScript` `HTML/CSS` | Completed | [📂 Code](https://github.com/melvin93-glich/Smart-X-Calculator) |
-| **93Music** | Interactive music web application featuring audio controls and playlists. | `JavaScript` `HTML/CSS` | Completed | [📂 Code](https://github.com/melvin93-glich/93Music) |
-
----
-
-## 🖼️ Project Showcase
-
-### 🚆 [AIRA - Railway AI Assistant](https://github.com/melvin93-glich/AIRA-Your-AI-RAILWAY-ASSISTANT)
-> An intelligent Railway Assistant leveraging NLP and AI to provide instant schedule updates, route information, and passenger query assistance.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![AI](https://img.shields.io/badge/AI-NLP-blueviolet?style=flat-square)
-![LLM](https://img.shields.io/badge/LLM-Generative_AI-10A37F?style=flat-square)
-
----
-
-### 💼 [AI Skill Gap & Job Recommendation System](https://github.com/melvin93-glich/AI-Skill-Gap-Analysis-Job-Recommendation-System)
-> AI-powered analytics platform that evaluates candidate skill sets against market job requirements to offer personalized learning pathways and job matches.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![ML](https://img.shields.io/badge/Machine_Learning-Scikit_Learn-orange?style=flat-square)
-![Pandas](https://img.shields.io/badge/Pandas-Data_Analysis-150458?style=flat-square)
-
----
-
-### 📚 [SmartStudy Assist](https://github.com/melvin93-glich/SmartStudy-Assist)
-> A smart productivity application built for students to organize notes, plan study sessions, and utilize automated AI assistance for academic success.
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚆 <a href="https://github.com/melvin93-glich/AIRA-Your-AI-RAILWAY-ASSISTANT">AIRA</a></h3>
+      <p>AI railway assistant using NLP &amp; LLMs for schedules, routes and passenger queries.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/NLP-blueviolet?style=flat-square" />
+      <img src="https://img.shields.io/badge/LLM-10A37F?style=flat-square" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>💼 <a href="https://github.com/melvin93-glich/AI-Skill-Gap-Analysis-Job-Recommendation-System">AI Skill Gap &amp; Job System</a></h3>
+      <p>Analyzes skill gaps against market demand and recommends jobs and learning paths.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/ML-orange?style=flat-square" />
+      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📚 <a href="https://github.com/melvin93-glich/SmartStudy-Assist">SmartStudy Assist</a></h3>
+      <p>Student productivity app: organize notes, plan study sessions, get AI help.</p>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎉 <a href="https://github.com/melvin93-glich/Event-planner">Event Planner</a></h3>
+      <p>Modern web app to streamline event organization and management.</p>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧮 <a href="https://github.com/melvin93-glich/Smart-X-Calculator">Smart-X Calculator</a></h3>
+      <p>Feature-rich smart calculator with advanced computations.</p>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/HTML%2FCSS-E34F26?style=flat-square" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎵 <a href="https://github.com/melvin93-glich/93Music">93Music</a></h3>
+      <p>Interactive music web app with audio controls and playlists.</p>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/HTML%2FCSS-E34F26?style=flat-square" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -126,45 +135,48 @@ Passionate **Software Engineer** specializing in **Artificial Intelligence, Mach
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=melvin93-glich&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=melvin93-glich&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=melvin93-glich&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=melvin93-glich&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170" />
 
-<br/><br/>
+<br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=melvin93-glich&theme=tokyonight&hide_border=true" alt="Streak Stats" width="97%" />
+<img src="https://streak-stats.demolab.com?user=melvin93-glich&theme=tokyonight&hide_border=true" alt="Streak Stats" />
 
-<br/><br/>
+<br/>
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=melvin93-glich&theme=tokyo-night&hide_border=true)
+<img src="https://github-profile-trophy.vercel.app/?username=melvin93-glich&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" alt="Trophies" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=melvin93-glich&theme=tokyo-night&hide_border=true" alt="Activity Graph" width="100%" />
 
 </div>
 
 ---
 
-## 🏆 Key Highlights & Focus Areas
+## 🏆 Focus Areas
 
-- 🚀 **AI & Machine Learning**: Deep dive into LLMs, Agentic AI, and RAG architectures.
-- 💻 **Full-Stack Engineering**: Building responsive, reactive web applications with modular components.
-- 📈 **Data Analytics**: Data manipulation, statistical analysis, and feature engineering using Pandas & Python ecosystem.
+- 🧠 **AI & Machine Learning**: LLMs, Agentic AI, RAG architectures
+- 💻 **Full-Stack Engineering**: Responsive, modular, reactive web apps
+- 📈 **Data Analytics**: Pandas, statistical analysis, feature engineering
 
 ---
 
-## 🌐 Connect With Me
+## 🤝 Let's Connect
 
 <div align="center">
 
+I'm always open to interesting projects and conversations. Reach out! 👇
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-2E90FA?style=for-the-badge&logo=vercel&logoColor=white)](https://mj-portfolio-three-pi.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/melvin-jessan-815b2b34b/)
-[![Resume](https://img.shields.io/badge/Google_Drive-Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1_t9Z4sZg9j9sCfI_do2TLhJno0SRuKM5?usp=drive_link)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kit28.24bam041@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/melvin93-glich)
 
-</div>
+<br/>
 
----
+⭐ *If you like my work, don't forget to star a repo!* ⭐
 
-<div align="center">
-
-⭐ **Thanks for visiting my profile!**  
-*"Don't forget to star ⭐ repositories you like!"*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C5CE7,50:2E90FA,100:0f2027&height=120&section=footer" width="100%" alt="Footer" />
 
 </div>
