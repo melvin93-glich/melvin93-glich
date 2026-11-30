@@ -13,7 +13,7 @@ Building intelligent, scalable applications with AI, ML, MERN & modern web techn
   <a href="https://github.com/melvin93-glich?tab=repositories"><img src="https://img.shields.io/github/stars/melvin93-glich?style=flat-square&color=yellow&label=TOTAL+STARS" alt="Stars" /></a>
 </p>
 
-[🌐 Portfolio](#-connect-with-me) • [📄 Resume](https://drive.google.com/drive/folders/1_t9Z4sZg9j9sCfI_do2TLhJno0SRuKM5?usp=drive_link) • [💼 LinkedIn](https://www.linkedin.com/in/melvin-jessan-815b2b34b/) • [📧 Email](mailto:kit28.24bam041@gmail.com)
+[🌐 Portfolio]([#-connect-with-me](https://mj-portfolio-three-pi.vercel.app/)) • [📄 Resume](https://drive.google.com/drive/folders/1_t9Z4sZg9j9sCfI_do2TLhJno0SRuKM5?usp=drive_link) • [💼 LinkedIn](https://www.linkedin.com/in/melvin-jessan-815b2b34b/) • [📧 Email](mailto:kit28.24bam041@gmail.com)
 
 ---
 
