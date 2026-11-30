@@ -127,6 +127,42 @@ class MelvinJessan:
       <img src="https://img.shields.io/badge/HTML%2FCSS-E34F26?style=flat-square" />
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔎 <a href="https://github.com/melvin93-glich/FoundIt-AI-Powered-Lost-Found-Matching-Platform-">FoundIt</a></h3>
+      <p>Full-stack lost &amp; found platform that matches items using computer vision, NLP, vector embeddings and multi-agent workflows.</p>
+      <img src="https://img.shields.io/badge/Computer_Vision-0A66C2?style=flat-square" />
+      <img src="https://img.shields.io/badge/NLP-blueviolet?style=flat-square" />
+      <img src="https://img.shields.io/badge/Vector_Embeddings-FF6F61?style=flat-square" />
+      <img src="https://img.shields.io/badge/Multi--Agent-6C5CE7?style=flat-square" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ <a href="https://github.com/melvin93-glich/Sentinel-API">Sentinel-API</a></h3>
+      <p>AI-assisted API security gateway with real-time anomaly detection, adaptive rate limiting, honeypots and an agentic analyst that explains incidents.</p>
+      <img src="https://img.shields.io/badge/API_Security-D14836?style=flat-square" />
+      <img src="https://img.shields.io/badge/Anomaly_Detection-orange?style=flat-square" />
+      <img src="https://img.shields.io/badge/Honeypots-181717?style=flat-square" />
+      <img src="https://img.shields.io/badge/Agentic_AI-6C5CE7?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧭 <a href="https://github.com/melvin93-glich/RoleFlow-Agentic-AI-Based-Talent-Discovery-Internal-Mobility">RoleFlow</a></h3>
+      <p>Agentic talent mobility platform that matches employees to internal roles with Fit &amp; Readiness scoring, skill-gap analysis and personalized learning paths.</p>
+      <img src="https://img.shields.io/badge/Agentic_AI-6C5CE7?style=flat-square" />
+      <img src="https://img.shields.io/badge/Skill_Matching-2E90FA?style=flat-square" />
+      <img src="https://img.shields.io/badge/Fit_Scoring-10A37F?style=flat-square" />
+      <img src="https://img.shields.io/badge/HR_Tech-F7931E?style=flat-square" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧪 <a href="https://github.com/melvin93-glich/codeinsight-ai">CodeInsight AI</a></h3>
+      <p>AI codebase auditor that runs static analysis and security audits, then delivers reports via CLI, Telegram bot and web UI.</p>
+      <img src="https://img.shields.io/badge/Static_Analysis-3776AB?style=flat-square" />
+      <img src="https://img.shields.io/badge/Security_Audit-D14836?style=flat-square" />
+      <img src="https://img.shields.io/badge/LLM_Reports-10A37F?style=flat-square" />
+      <img src="https://img.shields.io/badge/Telegram_Bot-26A5E4?style=flat-square&logo=telegram&logoColor=white" />
+    </td>
+  </tr>
 </table>
 
 ---
@@ -162,18 +198,7 @@ class MelvinJessan:
 
 ---
 
-## 🤝 Let's Connect
-
 <div align="center">
-
-I'm always open to interesting projects and conversations. Reach out! 👇
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-2E90FA?style=for-the-badge&logo=vercel&logoColor=white)](https://mj-portfolio-three-pi.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/melvin-jessan-815b2b34b/)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kit28.24bam041@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/melvin93-glich)
-
-<br/>
 
 ⭐ *If you like my work, don't forget to star a repo!* ⭐
 
