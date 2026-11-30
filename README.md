@@ -150,8 +150,8 @@ class MelvinJessan:
 
 <div align="center">
 
-<!-- Floating laptop animation (upload tech-laptop.svg to your profile repo root) -->
-<img src="https://raw.githubusercontent.com/melvin93-glich/melvin93-glich/main/tech-laptop.svg" width="650" alt="Tech Stack Animation" />
+<!-- Floating laptop animation (tech-laptop.svg must be in the same folder as this README) -->
+<img src="./tech-laptop.svg" width="650" alt="Tech Stack Animation" />
 
 <br/><br/>
 
@@ -247,13 +247,10 @@ class MelvinJessan:
 
 <img src="https://streak-stats.demolab.com?user=melvin93-glich&theme=tokyonight&hide_border=true" alt="Streak Stats" />
 
-<br/>
+<br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=melvin93-glich&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" alt="Trophies" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=melvin93-glich&theme=tokyo-night&hide_border=true" alt="Activity Graph" width="100%" />
+<!-- Contribution chart (more reliable than the old activity graph) -->
+<img src="https://ghchart.rshah.org/6C5CE7/melvin93-glich" alt="Contribution Chart" width="90%" />
 
 </div>
 
